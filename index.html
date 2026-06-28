@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+    <meta name="description" content="Birch Hill Academy in Sanfeairportbazzar-04, Achham, Nepal – nurturing excellence since 2048 B.S. Quality education, modern facilities, and holistic development." />
+    <meta name="keywords" content="Birch Hill Academy, Achham school, best boarding school Nepal, Sanfeairportbazzar school, admission 2083, ESTD 2048" />
+    <meta name="author" content="Birch Hill Academy" />
+    <link rel="canonical" href="https://www.birchhillacademy.edu.np/" />
+    <meta property="og:title" content="Birch Hill Academy – Excellence Since 2048" />
+    <meta property="og:description" content="Top boarding school in Achham, Nepal. Holistic education, dedicated faculty, and a legacy of 75+ years." />
+    <meta property="og:image" content="https://www.birchhillacademy.edu.np/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Birch Hill Academy | Achham, Nepal – Excellence Since 2048</title>
+    <!-- Tailwind + Fonts -->
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background: #fafbfc;
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        @keyframes gradientFlow {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeInLeft {
+            0% {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes fadeInRight {
+            0% {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes scaleIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.85);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        @keyframes pulseGlow {
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 18px rgba(220, 38, 38, 0);
+            }
+        }
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+            100% {
+                background-position: 200% 0;
+            }
+        }
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.95);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        @keyframes scrollCarousel {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(-100% * (8 / 2)));
+            }
+        }
+
+        .float-animation {
+            animation: float 5s ease-in-out infinite;
+        }
+        .animate-fadeInUp {
+            animation: fadeInUp 0.9s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+        .animate-fadeInRight {
+            animation: fadeInRight 0.8s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+        .animate-scaleIn {
+            animation: scaleIn 0.7s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+        .animate-bounceIn {
+            animation: bounceIn 0.8s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+
+        /* Navbar & Topbar transparency */
+        #mainNav {
+            background: transparent;
+            transition: all 0.45s cubic-bezier(0.23, 1, 0.32, 1);
+            border-bottom: 1px solid transparent;
+        }
+        #mainNav.nav-scrolled {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+        }
+        #mainNav .nav-link {
+            color: rgba(255, 255, 255, 0.9);
+            transition: color 0.35s ease;
+        }
+        #mainNav.nav-scrolled .nav-link {
+            color: #374151;
+        }
+        #mainNav.nav-scrolled .nav-link:hover {
+            color: #dc2626;
+        }
+        #mainNav .brand-text {
+            color: #ffffff;
+            transition: all 0.45s ease;
+            font-size: 1.25rem;
+            /* larger text, single line */
+            white-space: nowrap;
+        }
+        #mainNav.nav-scrolled .brand-text {
+            background: linear-gradient(135deg, #991b1b, #dc2626);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        #mainNav .logo-img {
+            border: none;
+            /* remove box/border */
+            border-radius: 0;
+            /* remove rounded corners */
+            transition: all 0.45s ease;
+            width: 64px;
+            height: 64px;
+            object-fit: cover;
+        }
+        #menuBtn {
+            color: #ffffff;
+            transition: color 0.35s ease;
+        }
+        #menuBtn.nav-scrolled-btn {
+            color: #991b1b;
+        }
+        #mobileMenu {
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        #mobileMenu a {
+            color: #374151;
+            transition: all 0.25s ease;
+        }
+        #mobileMenu a:hover {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+
+        /* Top Contact Bar – Transparent by default */
+        #topContactBar {
+            color: white;
+        }
+        #topContactBar a {
+            color: rgba(255, 255, 255, 0.95);
+        }
+        #topContactBar a:hover {
+            color: rgba(255, 255, 255, 0.75);
+        }
+        #topContactBar i {
+            color: white;
+        }
+        #topContactBar.topbar-scrolled {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+            color: #374151;
+        }
+        #topContactBar.topbar-scrolled a {
+            color: #374151;
+        }
+        #topContactBar.topbar-scrolled a:hover {
+            color: #dc2626;
+        }
+        #topContactBar.topbar-scrolled i {
+            color: #dc2626;
+        }
+        #topContactBar.topbar-scrolled .separator-line {
+            background-color: #d1d5db;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #dc2626, #ef4444, #f87171);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradientFlow 5s ease infinite;
+        }
+        .nav-link-underline {
+            position: relative;
+        }
+        .nav-link-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2.5px;
+            background: #dc2626;
+            transition: width 0.35s ease;
+            border-radius: 4px;
+        }
+        .nav-link-underline:hover::after {
+            width: 100%;
+        }
+
+        /* Reveal animations */
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .section-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .reveal-left.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .reveal-right.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-scale {
+            opacity: 0;
+            transform: scale(0.9);
+            transition: opacity 0.7s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .reveal-scale.revealed {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Stagger children */
+        .stagger-children>* {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.6s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .stagger-children.revealed>*:nth-child(1) {
+            transition-delay: 0s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(2) {
+            transition-delay: 0.12s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(3) {
+            transition-delay: 0.24s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(4) {
+            transition-delay: 0.36s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(5) {
+            transition-delay: 0.48s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(6) {
+            transition-delay: 0.6s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(7) {
+            transition-delay: 0.72s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-children.revealed>*:nth-child(8) {
+            transition-delay: 0.84s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Card hover */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            border: 1px solid rgba(220, 38, 38, 0.08);
+        }
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 45px -15px rgba(153, 27, 27, 0.2);
+            border-color: rgba(220, 38, 38, 0.3);
+        }
+
+        /* Book carousel */
+        .book-carousel-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: 2rem;
+        }
+        .book-carousel-track {
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .book-slide {
+            flex: 0 0 calc(100% / 3);
+            padding: 0 0.75rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .book-slide:hover {
+            transform: scale(1.03);
+        }
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #d1d5db;
+            transition: all 0.35s ease;
+            cursor: pointer;
+        }
+        .carousel-dot.active {
+            background: #dc2626;
+            width: 28px;
+            border-radius: 20px;
+        }
+
+        /* Notice card */
+        .notice-card {
+            transition: all 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+            border-left: 4px solid #dc2626;
+        }
+        .notice-card:hover {
+            transform: translateX(6px);
+            box-shadow: 0 16px 30px -10px rgba(153, 27, 27, 0.18);
+            border-left-color: #b91c1c;
+        }
+        .notice-card.urgent {
+            border-left-color: #ef4444;
+            animation: pulseGlow 2.5s ease-in-out infinite;
+        }
+
+        /* Testimonial */
+        .testimonial-slides {
+            display: flex;
+            transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .testimonial-dot {
+            transition: all 0.35s ease;
+        }
+        .testimonial-dot:hover {
+            transform: scale(1.4);
+        }
+
+        /* Partner logo */
+        .partner-logo {
+            filter: grayscale(100%);
+            transition: all 0.35s ease;
+        }
+        .partner-logo:hover {
+            filter: grayscale(0%);
+            transform: scale(1.06);
+        }
+
+        /* Credit */
+        .credit-red {
+            background: linear-gradient(135deg, #991b1b, #dc2626, #ef4444);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 600;
+            transition: all 0.4s;
+        }
+        .credit-red.scrolled {
+            background-position: 100% 50%;
+        }
+
+        /* Modern Footer */
+        .modern-footer {
+            background: linear-gradient(135deg, #fef2f2 0%, #ffffff 100%);
+            border-top: 1px solid rgba(220, 38, 38, 0.2);
+            position: relative;
+        }
+        .modern-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #b91c1c, #ef4444, #fca5a5, #b91c1c);
+            background-size: 200% 100%;
+            animation: gradientFlow 4s ease infinite;
+        }
+        .footer-newsletter input {
+            transition: all 0.3s ease;
+        }
+        .footer-newsletter input:focus {
+            border-color: #dc2626;
+            box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .book-slide {
+                flex: 0 0 100%;
+                padding: 0 0.5rem;
+            }
+            #mainNav .brand-text {
+                font-size: 1rem;
+                white-space: normal;
+            }
+            #mainNav .logo-img {
+                width: 48px;
+                height: 48px;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .book-slide {
+                flex: 0 0 50%;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased overflow-x-hidden">
+
+
+
+    <!-- Top Contact Bar (Transparent) -->
+    <div id="topContactBar" class="fixed top-0 left-0 w-full bg-transparent border-b border-transparent z-[60] py-2.5 px-4 transition-all duration-500">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-end items-center gap-4 text-xs sm:text-sm text-white">
+            <a href="https://maps.app.goo.gl/z4LyDZTRs2JraKCz9" target="_blank" rel="noopener" class="flex items-center gap-1.5 hover:text-gray-200 transition">
+                <i class="fas fa-map-pin w-4 h-4"></i><span>Sanfeairportbazzar-04, Achham, Nepal</span> </a>
+            <div class="h-4 w-px bg-white/30 hidden sm:block separator-line"></div>
+            <a href="tel:+9779865820120" class="flex items-center gap-1.5 hover:text-gray-200 transition"><i class="fas fa-phone-alt"></i><span>+977 9865820120 / 9708476726</span></a>
+            <div class="h-4 w-px bg-white/30 hidden sm:block separator-line"></div>
+            <a href="mailto:info@birchhillacademy.edu.np" class="flex items-center gap-1.5 hover:text-gray-200 transition"><i class="far fa-envelope"></i><span>info@birchhillacademy.edu.np</span></a>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-400" style="top: 0px;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3 group flex-shrink-0">
+                <img src="Image/School Logo.png" alt="Birch Hill Academy Logo" class="logo-img">
+                <span class="brand-text font-extrabold text-xl leading-tight">Birch Hill Academy</span>
+            </a>
+            <ul class="hidden md:flex space-x-7 font-semibold">
+                <li><a href="index.html" class="nav-link nav-link-underline relative pb-1">Home</a></li>
+                <li><a href="program.html" class="nav-link nav-link-underline relative pb-1">Programs</a></li>
+                <li><a href="teams.html" class="nav-link nav-link-underline relative pb-1">Team</a></li>
+                <li><a href="gallery.html" class="nav-link nav-link-underline relative pb-1">Gallery</a></li>
+                <li><a href="faqs.html" class="nav-link nav-link-underline relative pb-1">FAQs</a></li>
+            </ul>
+            <div class="hidden md:flex items-center gap-3 flex-shrink-0">
+                <a href="#" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-red-600 to-rose-600 text-white font-semibold shadow-md hover:shadow-lg transition transform hover:scale-105 text-sm"><i class="fas fa-lock mr-1"></i>Login</a>
+                <a href="#" class="px-5 py-2.5 rounded-full bg-amber-500 text-white font-semibold shadow-md hover:bg-amber-600 transition transform hover:scale-105 text-sm">Results</a>
+            </div>
+            <button id="menuBtn" class="md:hidden text-2xl p-2 rounded-lg transition-colors" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden flex-col md:hidden">
+            <a href="index.html" class="py-4 px-6 border-b border-gray-100 font-medium">Home</a>
+            <a href="program.html" class="py-4 px-6 border-b border-gray-100 font-medium">Programs</a>
+            <a href="teams.html" class="py-4 px-6 border-b border-gray-100 font-medium">Team</a>
+            <a href="gallery.html" class="py-4 px-6 border-b border-gray-100 font-medium">Gallery</a>
+            <a href="faqs.html" class="py-4 px-6 border-b border-gray-100 font-medium">FAQs</a>
+            <div class="flex gap-3 p-4">
+                <a href="#" class="flex-1 text-center bg-red-600 text-white py-3 rounded-full font-semibold shadow-md">Login</a>
+                <a href="#" class="flex-1 text-center bg-amber-500 text-white py-3 rounded-full font-semibold shadow-md">Results</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Slider (without overlay) -->
+        <section class="relative h-screen w-full overflow-hidden">
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-100 slider-bg">
+                <img src="Image/Background/Background 1.jpg" alt="School building and garden" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-0 slider-bg">
+                <img src="Image/Background/Background 2.jpg" alt="Students in library" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-0 slider-bg">
+                <img src="Image/Background/Background 3.jpg" alt="Playground activities" class="w-full h-full object-cover">
+            </div>
+             <div class="absolute inset-0 transition-opacity duration-1000 opacity-0 slider-bg">
+                <img src="Image/Background/Background 4.jpg" alt="Playground activities" class="w-full h-full object-cover">
+            </div>
+            <div class="relative z-10 h-full flex flex-col justify-center items-center text-center text-white px-4 sm:px-6">
+                <div class="max-w-4xl animate-fadeInUp">
+                    <span class="inline-block px-5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs sm:text-sm font-semibold tracking-wider mb-5 border border-white/30">ESTD 2063 B.S. • 20+ Years of Legacy</span>
+                    <h1 class="hero-title text-4xl sm:text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-2xl">Welcome to <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-rose-300">Birch Hill</span></h1>
+                    <p class="hero-subtitle text-lg sm:text-xl md:text-2xl text-white/90 mt-4 font-medium">Academy</p>
+                    <p class="text-base sm:text-lg text-gray-100 max-w-2xl mx-auto mt-6">Nurturing intellect, character, and creativity in the heart of Achham.</p>
+                    <div class="mt-10 flex flex-wrap justify-center gap-4 sm:gap-5">
+                        <a href="#" class="px-7 sm:px-8 py-3 sm:py-3.5 bg-gradient-to-r from-red-600 to-rose-600 rounded-full text-white font-bold shadow-xl hover:scale-105 transition-transform text-sm sm:text-base"><i class="fas fa-graduation-cap mr-2"></i>Admission 2083</a>
+                        <a href="#" class="px-7 sm:px-8 py-3 sm:py-3.5 bg-white/15 backdrop-blur-sm border border-white/50 rounded-full text-white font-semibold hover:bg-white/25 transition text-sm sm:text-base"><i class="far fa-calendar-check mr-2"></i>Virtual Tour</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Principal Message -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28 section-reveal">
+            <div class="grid md:grid-cols-2 gap-10 md:gap-14 items-center">
+                <div class="order-2 md:order-1 relative reveal-left">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-red-400 to-rose-400 rounded-3xl blur-2xl opacity-25"></div>
+                    <img src="Image/Teacher Photo/Principal.jpg" alt="Principal" class="rounded-3xl shadow-2xl w-full object-cover relative z-10 border-4 border-white max-h-[500px]" loading="lazy">
+                </div>
+                <div class="order-1 md:order-2 space-y-5 reveal-right">
+                    <span class="inline-block text-red-700 font-semibold tracking-wide bg-red-50 px-4 py-1.5 rounded-full text-sm"><i class="fas fa-seedling mr-2"></i>Principal's Message</span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800">Shaping <span class="gradient-text">Tomorrow's Leaders</span></h2>
+                    <p class="text-gray-600 leading-relaxed text-base sm:text-lg">At Birch Hill Academy, we believe education extends beyond textbooks. With a legacy since 2048 B.S., we blend traditional values with modern pedagogy. Our dedicated faculty ensures every child discovers their unique potential.</p>
+                    <div class="pt-5 border-l-4 border-red-600 pl-6">
+                        <p class="font-bold text-gray-800 text-xl">Pushkar Bhattarai</p>
+                        <p class="text-gray-500">Principal, Birch Hill Academy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Excellence in Every Step (4 cards) -->
+        <section class="bg-gradient-to-b from-red-50/50 to-white py-20 md:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-14 section-reveal">
+                    <span class="text-red-700 font-bold uppercase tracking-wider text-sm">Why Birch Hill</span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-3 text-gray-800">Excellence in <span class="gradient-text">Every Step</span></h2>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 stagger-children">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover text-center border border-red-100">
+                        <div class="w-20 h-20 bg-red-100 rounded-2xl flex items-center justify-center text-4xl mx-auto mb-6 text-red-700"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Expert Faculty</h3>
+                        <p class="text-gray-600">Highly qualified educators with a passion for mentoring and innovative teaching.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover text-center border border-red-100">
+                        <div class="w-20 h-20 bg-rose-100 rounded-2xl flex items-center justify-center text-4xl mx-auto mb-6 text-rose-700"><i class="fas fa-flask"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Modern Labs</h3>
+                        <p class="text-gray-600">State-of-the-art science, computer, and language labs for hands-on learning.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover text-center border border-red-100">
+                        <div class="w-20 h-20 bg-amber-100 rounded-2xl flex items-center justify-center text-4xl mx-auto mb-6 text-amber-700"><i class="fas fa-futbol"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Sports & Arts</h3>
+                        <p class="text-gray-600">Extensive grounds, indoor sports, music, and drama for all-round development.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover text-center border border-red-100">
+                        <div class="w-20 h-20 bg-purple-100 rounded-2xl flex items-center justify-center text-4xl mx-auto mb-6 text-purple-700"><i class="fas fa-book-open"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Library & Digital</h3>
+                        <p class="text-gray-600">Rich library with digital resources, fostering research and lifelong reading habits.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Partners -->
+        <section class="py-20 md:py-28 bg-gradient-to-b from-white to-red-50/30 section-reveal">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-14">
+                    <span class="text-red-700 font-bold uppercase tracking-wider text-sm">Trusted By</span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-3 text-gray-800">Our <span class="gradient-text">Partners</span></h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto mt-4">Proudly collaborating with leading organizations to enhance education.</p>
+                </div>
+                <div class="flex flex-wrap justify-center items-center gap-10 md:gap-16">
+                    <div class="bg-white rounded-3xl p-6 shadow-xl partner-logo cursor-pointer border border-red-100 w-48 sm:w-52 text-center transition">
+                        <img src="Image/Digital Nepal.png" alt="Digital Nepal" class="w-full h-auto object-contain mb-2" loading="lazy">
+                        <p class="text-sm font-medium text-gray-600">Digital Nepal</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 shadow-xl partner-logo cursor-pointer border border-red-100 w-48 sm:w-52 text-center transition">
+                        <img src="Image/Sudeep Logo.png" alt="Supeksha Innovations" class="w-full h-auto object-contain mb-2" loading="lazy">
+                        <p class="text-sm font-medium text-gray-600">Supeksha Innovations Nepal</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-20 md:py-28 bg-red-50/40 section-reveal">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-12">
+                    <span class="text-red-700 font-bold">Student Voices</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold mt-2">What Our Community Says</h2>
+                </div>
+                <div class="relative overflow-hidden rounded-3xl bg-white/70 backdrop-blur-sm p-8 md:p-12 shadow-xl border border-red-100">
+                    <div class="testimonial-slides">
+                        <div class="min-w-full flex flex-col items-center text-center">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-24 h-24 rounded-full object-cover border-4 border-white shadow-lg mb-5" alt="Anjali Thapa" loading="lazy">
+                            <p class="italic text-gray-700 text-lg max-w-2xl">"Birch Hill Academy gave me confidence and a strong foundation. Teachers are incredibly supportive."</p>
+                            <h4 class="mt-5 font-bold text-xl text-red-800">Anjali Thapa</h4>
+                            <p class="text-gray-500">Batch 2078</p>
+                        </div>
+                        <div class="min-w-full flex flex-col items-center text-center">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-24 h-24 rounded-full object-cover border-4 border-white shadow-lg mb-5" alt="Sujan Bista" loading="lazy">
+                            <p class="italic text-gray-700 text-lg max-w-2xl">"Excellent facilities and caring mentors. I'm proud to be a Birch Hill student."</p>
+                            <h4 class="mt-5 font-bold text-xl text-red-800">Sujan Bista</h4>
+                            <p class="text-gray-500">Batch 2079</p>
+                        </div>
+                        <div class="min-w-full flex flex-col items-center text-center">
+                            <img src="https://randomuser.me/api/portraits/women/63.jpg" class="w-24 h-24 rounded-full object-cover border-4 border-white shadow-lg mb-5" alt="Pratiksha Chand" loading="lazy">
+                            <p class="italic text-gray-700 text-lg max-w-2xl">"The holistic approach helped me excel in both academics and extracurriculars."</p>
+                            <h4 class="mt-5 font-bold text-xl text-red-800">Pratiksha Chand</h4>
+                            <p class="text-gray-500">Batch 2081</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center gap-3 mt-8">
+                        <span class="testimonial-dot w-3 h-3 rounded-full bg-red-600 cursor-pointer" data-index="0"></span>
+                        <span class="testimonial-dot w-3 h-3 rounded-full bg-gray-300 cursor-pointer" data-index="1"></span>
+                        <span class="testimonial-dot w-3 h-3 rounded-full bg-gray-300 cursor-pointer" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notice & Downloads -->
+        <section class="py-20 md:py-28 bg-white section-reveal">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-14">
+                    <span class="text-red-700 font-bold uppercase tracking-wider text-sm">Stay Informed</span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-3 text-gray-800">Notice Board & <span class="gradient-text">Downloads</span></h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto mt-4">Stay updated with the latest school announcements and access textbooks in PDF format.</p>
+                </div>
+
+                <!-- Notice Board -->
+                <div class="mb-16 reveal-left">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                        <span class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center text-red-500"><i class="fas fa-bell"></i></span>
+                        Recent Notices
+                    </h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <div class="notice-card urgent bg-white rounded-2xl p-5 shadow-lg cursor-pointer" onclick="window.open('pdf/admission-notice-2083.pdf', '_blank')">
+                            <span class="inline-block bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full mb-3">🔴 Urgent</span>
+                            <h4 class="font-bold text-gray-800 text-lg">Admission Open for 2083</h4>
+                            <p class="text-gray-500 text-sm mt-2 line-clamp-2">Applications are now open for the new academic session 2083. Limited seats available.</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-400"><i class="far fa-calendar mr-1"></i> Chaitra 15, 2082</span>
+                                <span class="text-red-600 text-sm font-semibold hover:underline flex items-center gap-1"><i class="fas fa-download"></i> PDF</span>
+                            </div>
+                        </div>
+                        <div class="notice-card bg-white rounded-2xl p-5 shadow-lg cursor-pointer" onclick="window.open('pdf/exam-routine-2082.pdf', '_blank')">
+                            <span class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full mb-3">Exam</span>
+                            <h4 class="font-bold text-gray-800 text-lg">Annual Exam Routine 2082</h4>
+                            <p class="text-gray-500 text-sm mt-2 line-clamp-2">Final examination schedule for grades 1 through 10. Exams commence from Chaitra 25.</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-400"><i class="far fa-calendar mr-1"></i> Chaitra 5, 2082</span>
+                                <span class="text-red-600 text-sm font-semibold hover:underline flex items-center gap-1"><i class="fas fa-download"></i> PDF</span>
+                            </div>
+                        </div>
+                        <div class="notice-card bg-white rounded-2xl p-5 shadow-lg cursor-pointer" onclick="window.open('pdf/holiday-notice.pdf', '_blank')">
+                            <span class="inline-block bg-amber-100 text-amber-700 text-xs font-bold px-3 py-1 rounded-full mb-3">Holiday</span>
+                            <h4 class="font-bold text-gray-800 text-lg">Holi Festival Holiday Notice</h4>
+                            <p class="text-gray-500 text-sm mt-2 line-clamp-2">School will remain closed from Falgun 28 to Chaitra 2 for the Holi festival.</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-400"><i class="far fa-calendar mr-1"></i> Falgun 25, 2082</span>
+                                <span class="text-red-600 text-sm font-semibold hover:underline flex items-center gap-1"><i class="fas fa-download"></i> PDF</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Books Auto‑Scroll Carousel -->
+                <div class="reveal-right">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                        <span class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center text-red-600"><i class="fas fa-book-open"></i></span>
+                        School Books – Click to Open PDF
+                    </h3>
+                    <div class="book-carousel-wrapper relative">
+                        <div id="bookTrack" class="book-carousel-track">
+                            <!-- Book 1 -->
+                            <div class="book-slide" onclick="window.open('pdf/english-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-book text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-3xl drop-shadow-lg">ENGLISH</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 2 -->
+                            <div class="book-slide" onclick="window.open('pdf/nepali-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-red-500 to-rose-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-book text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-3xl drop-shadow-lg">NEPALI</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 3 -->
+                            <div class="book-slide" onclick="window.open('pdf/math-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-purple-500 to-violet-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-calculator text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-3xl drop-shadow-lg">MATH</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 4 -->
+                            <div class="book-slide" onclick="window.open('pdf/science-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-green-500 to-teal-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-flask text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-3xl drop-shadow-lg">SCIENCE</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 5 -->
+                            <div class="book-slide" onclick="window.open('pdf/social-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-orange-500 to-amber-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-globe-asia text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-2xl drop-shadow-lg">SOCIAL</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 6 -->
+                            <div class="book-slide" onclick="window.open('pdf/computer-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-laptop-code text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-2xl drop-shadow-lg">COMPUTER</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 7 -->
+                            <div class="book-slide" onclick="window.open('pdf/health-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-pink-500 to-rose-500 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-heartbeat text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-2xl drop-shadow-lg">HEALTH</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                            <!-- Book 8 -->
+                            <div class="book-slide" onclick="window.open('pdf/moral-textbook.pdf', '_blank')">
+                                <div class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl p-8 text-center shadow-lg cursor-pointer h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                                    <i class="fas fa-hands text-white/20 text-6xl absolute bottom-2 right-2"></i>
+                                    <span class="text-white font-extrabold text-2xl drop-shadow-lg">MORAL</span>
+                                    <span class="text-white/80 text-sm mt-2">Grade 5–10</span>
+                                    <span class="absolute bottom-5 right-5 bg-white/20 p-2 rounded-full text-white"><i class="fas fa-download"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="carouselDots" class="flex justify-center gap-2 mt-8"></div>
+                    </div>
+                    <p class="text-center text-gray-400 text-xs mt-6">Click any book cover to open the PDF directly. Textbooks for academic session 2083.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modern Footer -->
+    <footer class="modern-footer pt-16 pb-8 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="Image/School Logo.png" alt="logo" class="h-10 w-10 rounded-lg object-cover border border-red-200" loading="lazy">
+                        <span class="text-lg font-extrabold text-gray-800">Birch Hill Academy</span>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed">Nurturing excellence since 2063 B.S. A premier English boarding school in Achham.</p>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-red-200 to-transparent my-4"></div>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="hover:text-red-600 transition"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="hover:text-red-600 transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-gray-600 text-sm">
+                        <li><a href="index.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs text-red-500 mr-2"></i>Home</a></li>
+                        <li><a href="program.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Program</a></li>
+                        <li><a href="teams.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Our Team</a></li>
+                        <li><a href="gallery.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Gallery</a></li>
+                        <li><a href="faqs.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Contact</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2"><i class="fas fa-map-marker-alt text-red-600 mt-1"></i><a href="https://maps.app.goo.gl/z4LyDZTRs2JraKCz9" class="hover:text-red-700">Sanfeairportbazzar-04, Achham, Nepal</a></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-phone-alt text-red-600"></i><a href="tel:+9779865820120" class="hover:text-red-700">+977 9865820120 / 9708476726</a></li>
+                        <li class="flex items-center gap-2"><i class="far fa-envelope text-red-600"></i><a href="mailto:info@birchhillacademy.edu.np" class="hover:text-red-700">info@birchhillacademy.edu.np</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4 class="font-bold text-gray-800 mb-4">Newsletter</h4>
+                    <p class="text-gray-500 text-xs mb-4">Get updates on events and admissions.</p>
+                    <input type="email" placeholder="Your email" class="w-full px-4 py-3 rounded-full bg-white border text-sm mb-3 focus:ring-2 focus:ring-red-200 outline-none transition shadow-sm">
+                    <button class="bg-red-600 text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-red-700 w-full shadow-md hover:shadow-lg transition">Subscribe</button>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 my-8"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-2">
+                <p>© 2025 Birch Hill Academy. All rights reserved.</p>
+<p class="flex items-center gap-1">Crafted with <span class="text-red-500 text-lg">❤️</span> by <a href="https://www.sudeeppandit.com.np" target="_blank" rel="noopener noreferrer" id="supekshaCredit" class="credit-red font-semibold">Sudeep Pandit</a></p>            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 bg-gradient-to-r from-red-600 to-rose-600 text-white p-3.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 z-50 border border-white/30" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up text-lg"></i>
+    </button>
+
+    <script>
+        (function() {
+            // Preloader
+            window.addEventListener('load', function() {
+                setTimeout(() => {
+                    const preloader = document.getElementById('preloader');
+                    preloader.style.opacity = '0';
+                    preloader.style.pointerEvents = 'none';
+                    setTimeout(() => preloader.style.display = 'none', 700);
+                }, 600);
+                adjustLayout();
+                initScrollHandler();
+                initBookCarousel();
+            });
+
+            // Adjust navbar position based on top contact bar
+            function adjustLayout() {
+                const topBar = document.getElementById('topContactBar');
+                const nav = document.getElementById('mainNav');
+                if (topBar && nav) {
+                    const topBarHeight = topBar.offsetHeight;
+                    nav.style.top = topBarHeight + 'px';
+                }
+            }
+            window.addEventListener('resize', adjustLayout);
+
+            // Scroll handler for navbar, topbar, scroll-to-top, credit
+            function initScrollHandler() {
+                const nav = document.getElementById('mainNav');
+                const topBar = document.getElementById('topContactBar');
+                const menuBtn = document.getElementById('menuBtn');
+                const scrollTopBtn = document.getElementById('scrollTopBtn');
+                const credit = document.getElementById('supekshaCredit');
+
+                function onScroll() {
+                    const scrollY = window.scrollY;
+
+                    // Navbar
+                    if (scrollY > 60) {
+                        nav.classList.add('nav-scrolled');
+                        if (menuBtn) menuBtn.classList.add('nav-scrolled-btn');
+                    } else {
+                        nav.classList.remove('nav-scrolled');
+                        if (menuBtn) menuBtn.classList.remove('nav-scrolled-btn');
+                    }
+
+                    // Top contact bar
+                    if (topBar) {
+                        if (scrollY > 60) {
+                            topBar.classList.add('topbar-scrolled');
+                        } else {
+                            topBar.classList.remove('topbar-scrolled');
+                        }
+                    }
+
+                    // Scroll to top button
+                    if (scrollY > 400) {
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto');
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                    } else {
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto');
+                    }
+
+                    // Credit animation
+                    if (credit) {
+                        if (scrollY > 200) credit.classList.add('scrolled');
+                        else credit.classList.remove('scrolled');
+                    }
+                }
+
+                window.addEventListener('scroll', onScroll);
+                onScroll(); // initial state
+            }
+
+            // Mobile menu logic
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            let menuOpen = false;
+
+            menuBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                menuOpen = !menuOpen;
+                if (menuOpen) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    mobileMenu.style.animation = 'fadeInUp 0.35s cubic-bezier(0.2, 0.9, 0.3, 1) forwards';
+                    menuBtn.innerHTML = '<i class="fas fa-times"></i>';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+
+            document.addEventListener('click', function(e) {
+                if (menuOpen && !mobileMenu.contains(e.target) && e.target !== menuBtn && !menuBtn.contains(e
+                        .target)) {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            window.addEventListener('scroll', function() {
+                if (menuOpen && window.scrollY > 100) {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            // Hero slider background
+            let slideIndex = 0;
+            const slides = document.querySelectorAll('.slider-bg');
+            if (slides.length > 1) {
+                setInterval(() => {
+                    slides[slideIndex].classList.remove('opacity-100');
+                    slides[slideIndex].classList.add('opacity-0');
+                    slideIndex = (slideIndex + 1) % slides.length;
+                    slides[slideIndex].classList.remove('opacity-0');
+                    slides[slideIndex].classList.add('opacity-100');
+                }, 5000);
+            }
+
+            // Testimonials slider
+            const testimonialTrack = document.querySelector('.testimonial-slides');
+            const testimonialDots = document.querySelectorAll('.testimonial-dot');
+            let currentTestimonial = 0;
+            const totalTestimonials = testimonialDots.length;
+
+            function updateTestimonial(idx) {
+                if (testimonialTrack) testimonialTrack.style.transform = `translateX(-${idx * 100}%)`;
+                testimonialDots.forEach((d, i) => {
+                    d.classList.toggle('bg-red-600', i === idx);
+                    d.classList.toggle('bg-gray-300', i !== idx);
+                });
+                currentTestimonial = idx;
+            }
+            testimonialDots.forEach((d, i) => d.addEventListener('click', () => updateTestimonial(i)));
+            if (totalTestimonials > 1) {
+                setInterval(() => {
+                    let next = (currentTestimonial + 1) % totalTestimonials;
+                    updateTestimonial(next);
+                }, 6000);
+            }
+
+            // Book Carousel Auto‑Scroll
+            function initBookCarousel() {
+                const track = document.getElementById('bookTrack');
+                const slides = track.querySelectorAll('.book-slide');
+                const dotsContainer = document.getElementById('carouselDots');
+                let currentIndex = 0;
+                const totalSlides = slides.length;
+                let autoScrollInterval;
+                let isTransitioning = false;
+
+                // Create dots
+                for (let i = 0; i < totalSlides; i++) {
+                    const dot = document.createElement('span');
+                    dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+                    dot.addEventListener('click', () => goToSlide(i));
+                    dotsContainer.appendChild(dot);
+                }
+                const dots = dotsContainer.querySelectorAll('.carousel-dot');
+
+                function goToSlide(index) {
+                    if (isTransitioning) return;
+                    isTransitioning = true;
+                    currentIndex = index;
+                    const slideWidth = slides[0].getBoundingClientRect().width;
+                    const gap = 24;
+                    const offset = -currentIndex * (slideWidth + gap);
+                    track.style.transform = `translateX(${offset}px)`;
+                    updateDots();
+                    setTimeout(() => { isTransitioning = false; }, 600);
+                }
+
+                function updateDots() {
+                    dots.forEach((dot, idx) => {
+                        dot.classList.toggle('active', idx === currentIndex);
+                    });
+                }
+
+                function nextSlide() {
+                    const next = (currentIndex + 1) % totalSlides;
+                    goToSlide(next);
+                }
+
+                // Start auto‑scroll
+                autoScrollInterval = setInterval(nextSlide, 3500);
+
+                // Pause auto on hover
+                const wrapper = document.querySelector('.book-carousel-wrapper');
+                wrapper.addEventListener('mouseenter', () => clearInterval(autoScrollInterval));
+                wrapper.addEventListener('mouseleave', () => {
+                    autoScrollInterval = setInterval(nextSlide, 3500);
+                });
+
+                // Recalculate on resize (keep current slide)
+                window.addEventListener('resize', () => {
+                    const slideWidth = slides[0].getBoundingClientRect().width;
+                    const gap = 24;
+                    track.style.transform = `translateX(-${currentIndex * (slideWidth + gap)}px)`;
+                });
+
+                // Touch swipe support
+                let touchStartX = 0;
+                let touchEndX = 0;
+                track.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+                track.addEventListener('touchend', (e) => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    handleSwipe();
+                });
+
+                function handleSwipe() {
+                    const diff = touchStartX - touchEndX;
+                    if (Math.abs(diff) > 40) {
+                        clearInterval(autoScrollInterval);
+                        if (diff > 0) {
+                            nextSlide();
+                        } else {
+                            const prev = (currentIndex - 1 + totalSlides) % totalSlides;
+                            goToSlide(prev);
+                        }
+                        autoScrollInterval = setInterval(nextSlide, 3500);
+                    }
+                }
+            }
+
+            // Scroll reveal observer
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('revealed');
+                        revealObserver.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+            document.querySelectorAll('.section-reveal, .reveal-left, .reveal-right, .reveal-scale, .stagger-children')
+                .forEach(el => revealObserver.observe(el));
+
+            // Scroll to top button
+            document.getElementById('scrollTopBtn').addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Context menu prevention
+            document.addEventListener('contextmenu', e => e.preventDefault());
+
+            // Keyboard escape for mobile menu
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && menuOpen) {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        })();
+
+        // Disable common developer-tool shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.keyCode === 123) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 73) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 74) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 67) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.keyCode === 85) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.keyCode === 83) {
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        document.addEventListener('contextmenu', e => e.preventDefault());
+    </script>
+</body>
+</html>

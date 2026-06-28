@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+    <meta name="description" content="Meet the dedicated team at Birch Hill Academy – passionate educators and staff in Sanfeairportbazzar-04, Achham, Nepal. ESTD 2048 B.S." />
+    <meta name="keywords" content="Birch Hill Academy team, Achham school staff, teachers, principal, Pre-School, Primary, Secondary" />
+    <title>Our Team - Birch Hill Academy | Achham, Nepal</title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background: #fafbfc;
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes gradientFlow {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        .animate-fadeInUp {
+            animation: fadeInUp 0.9s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #dc2626, #ef4444, #f87171);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradientFlow 5s ease infinite;
+        }
+
+        /* Navbar & Topbar transparency */
+        #mainNav {
+            background: transparent;
+            transition: all 0.45s cubic-bezier(0.23, 1, 0.32, 1);
+            border-bottom: 1px solid transparent;
+        }
+        #mainNav.nav-scrolled {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+        }
+        #mainNav .nav-link {
+            color: rgba(255, 255, 255, 0.9);
+            transition: color 0.35s ease;
+        }
+        #mainNav.nav-scrolled .nav-link {
+            color: #374151;
+        }
+        #mainNav.nav-scrolled .nav-link:hover {
+            color: #dc2626;
+        }
+        #mainNav .brand-text {
+            color: #ffffff;
+            transition: all 0.45s ease;
+            font-size: 1.25rem;
+            white-space: nowrap;
+        }
+        #mainNav.nav-scrolled .brand-text {
+            background: linear-gradient(135deg, #991b1b, #dc2626);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        #mainNav .logo-img {
+            border: none;
+            border-radius: 0;
+            transition: all 0.45s ease;
+            width: 64px;
+            height: 64px;
+            object-fit: cover;
+        }
+        #menuBtn {
+            color: #ffffff;
+            transition: color 0.35s ease;
+        }
+        #menuBtn.nav-scrolled-btn {
+            color: #991b1b;
+        }
+        #mobileMenu {
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        #mobileMenu a {
+            color: #374151;
+            transition: all 0.25s ease;
+        }
+        #mobileMenu a:hover {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+
+        /* Top Contact Bar – Transparent by default */
+        #topContactBar {
+            color: white;
+        }
+        #topContactBar a {
+            color: rgba(255, 255, 255, 0.95);
+        }
+        #topContactBar a:hover {
+            color: rgba(255, 255, 255, 0.75);
+        }
+        #topContactBar i {
+            color: white;
+        }
+        #topContactBar.topbar-scrolled {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+            color: #374151;
+        }
+        #topContactBar.topbar-scrolled a {
+            color: #374151;
+        }
+        #topContactBar.topbar-scrolled a:hover {
+            color: #dc2626;
+        }
+        #topContactBar.topbar-scrolled i {
+            color: #dc2626;
+        }
+        #topContactBar.topbar-scrolled .separator-line {
+            background-color: #d1d5db;
+        }
+
+        /* Reveal animations */
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .section-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .reveal-left.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
+        .reveal-right.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Team card */
+        .team-card {
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            border: 1px solid rgba(220, 38, 38, 0.08);
+        }
+        .team-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 30px -12px rgba(153, 27, 27, 0.2);
+            border-color: rgba(220, 38, 38, 0.3);
+        }
+
+        /* Tabs */
+        .team-tab {
+            transition: all 0.3s ease;
+        }
+        .team-tab.active {
+            background: linear-gradient(135deg, #dc2626, #ef4444);
+            color: white;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+        }
+
+        /* Modern Footer */
+        .modern-footer {
+            background: linear-gradient(135deg, #fef2f2 0%, #ffffff 100%);
+            border-top: 1px solid rgba(220, 38, 38, 0.2);
+            position: relative;
+        }
+        .modern-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #b91c1c, #ef4444, #fca5a5, #b91c1c);
+            background-size: 200% 100%;
+            animation: gradientFlow 4s ease infinite;
+        }
+
+        .credit-red {
+            background: linear-gradient(135deg, #991b1b, #dc2626, #ef4444);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 600;
+        }
+
+        .nav-link-underline {
+            position: relative;
+        }
+        .nav-link-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2.5px;
+            background: #dc2626;
+            transition: width 0.35s ease;
+            border-radius: 4px;
+        }
+        .nav-link-underline:hover::after {
+            width: 100%;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            #mainNav .brand-text {
+                font-size: 1rem;
+                white-space: normal;
+            }
+            #mainNav .logo-img {
+                width: 48px;
+                height: 48px;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 bg-gradient-to-br from-red-50 to-rose-100 flex flex-col items-center justify-center z-[10000] transition-all duration-700">
+        <div class="relative">
+            <img src="Image/Sudeep Logo.png" alt="Supeksha Innovations Nepal" class="w-28 h-28 animate-pulse drop-shadow-2xl rounded-2xl">
+            <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-12 h-1 bg-red-500 rounded-full animate-ping"></div>
+        </div>
+        <h2 class="mt-10 text-xl font-bold bg-gradient-to-r from-red-700 to-rose-600 bg-clip-text text-transparent">Supeksha Innovations Nepal</h2>
+        <p class="text-red-600 text-sm mt-2 animate-pulse">Loading excellence...</p>
+    </div>
+
+    <!-- Top Contact Bar (Transparent) -->
+    <div id="topContactBar" class="fixed top-0 left-0 w-full bg-transparent border-b border-transparent z-[60] py-2.5 px-4 transition-all duration-500">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-end items-center gap-4 text-xs sm:text-sm text-white">
+            <a href="https://maps.app.goo.gl/z4LyDZTRs2JraKCz9" target="_blank" rel="noopener" class="flex items-center gap-1.5 hover:text-gray-200 transition">
+                <i class="fas fa-map-pin w-4 h-4"></i><span>Sanfeairportbazzar-04, Achham, Nepal</span>
+            </a>
+            <div class="h-4 w-px bg-white/30 hidden sm:block separator-line"></div>
+            <a href="tel:+9779865820120" class="flex items-center gap-1.5 hover:text-gray-200 transition"><i class="fas fa-phone-alt"></i><span>+977 9865820120 / 9708476726</span></a>
+            <div class="h-4 w-px bg-white/30 hidden sm:block separator-line"></div>
+            <a href="mailto:info@birchhillacademy.edu.np" class="flex items-center gap-1.5 hover:text-gray-200 transition"><i class="far fa-envelope"></i><span>info@birchhillacademy.edu.np</span></a>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-400" style="top: 0px;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3 group flex-shrink-0">
+                <img src="Image/School Logo.jpg" alt="Birch Hill Academy Logo" class="logo-img">
+                <span class="brand-text font-extrabold text-xl leading-tight">Birch Hill Academy</span>
+            </a>
+            <ul class="hidden md:flex space-x-7 font-semibold">
+                <li><a href="index.html" class="nav-link nav-link-underline relative pb-1">Home</a></li>
+                <li><a href="program.html" class="nav-link nav-link-underline relative pb-1">Programs</a></li>
+                <li><a href="teams.html" class="nav-link nav-link-underline relative pb-1 text-red-300 font-bold">Team</a></li>
+                <li><a href="gallery.html" class="nav-link nav-link-underline relative pb-1">Gallery</a></li>
+                <li><a href="faqs.html" class="nav-link nav-link-underline relative pb-1">FAQs</a></li>
+            </ul>
+            <div class="hidden md:flex items-center gap-3 flex-shrink-0">
+                <a href="#" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-red-600 to-rose-600 text-white font-semibold shadow-md hover:shadow-lg transition transform hover:scale-105 text-sm"><i class="fas fa-lock mr-1"></i>Login</a>
+                <a href="#" class="px-5 py-2.5 rounded-full bg-amber-500 text-white font-semibold shadow-md hover:bg-amber-600 transition transform hover:scale-105 text-sm">Results</a>
+            </div>
+            <button id="menuBtn" class="md:hidden text-2xl p-2 rounded-lg transition-colors" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden flex-col md:hidden">
+            <a href="index.html" class="py-4 px-6 border-b border-gray-100 font-medium">Home</a>
+            <a href="program.html" class="py-4 px-6 border-b border-gray-100 font-medium">Programs</a>
+            <a href="teams.html" class="py-4 px-6 border-b border-gray-100 font-medium text-red-700"> Team</a>
+            <a href="gallery.html" class="py-4 px-6 border-b border-gray-100 font-medium"> Gallery</a>
+            <a href="faqs.html" class="py-4 px-6 border-b border-gray-100 font-medium"> FAQs</a>
+            <div class="flex gap-3 p-4">
+                <a href="#" class="flex-1 text-center bg-red-600 text-white py-3 rounded-full font-semibold shadow-md"><i class="fas fa-lock mr-1"></i>Login</a>
+                <a href="#" class="flex-1 text-center bg-amber-500 text-white py-3 rounded-full font-semibold shadow-md">Results</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Full‑screen Hero (no overlay) -->
+    <section class="relative h-screen w-full overflow-hidden">
+        <img src="Image/Background/Background 3.jpg" alt="Team Hero" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/25"></div> <!-- subtle dark overlay for text readability -->
+        <div class="absolute inset-0 z-10 flex flex-col justify-center items-center text-center text-white px-4 sm:px-6">
+            <div class="max-w-4xl animate-fadeInUp">
+                <span class="inline-block px-5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs sm:text-sm font-semibold tracking-wider mb-5 border border-white/30">👥 Our People</span>
+                <h1 class="hero-title text-4xl sm:text-5xl md:text-7xl font-extrabold mb-4 drop-shadow-2xl">Meet Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-rose-300">Dedicated Team</span></h1>
+                <p class="text-lg sm:text-xl md:text-2xl text-white/90 max-w-2xl mx-auto">Passionate educators and staff committed to student success and holistic development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Tabs (sticky) -->
+    <div class="sticky top-0 z-40 bg-white/80 backdrop-blur-md shadow-md py-4" id="tabsContainer">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <ul class="flex flex-wrap justify-center gap-3">
+                <li><button class="team-tab active px-6 py-2 rounded-full font-semibold transition-all duration-300" data-tab="staff"><i class="fas fa-user-tie mr-2"></i>Member of Staff</button></li>
+                <li><button class="team-tab px-6 py-2 rounded-full font-semibold transition-all duration-300 bg-gray-100 text-gray-700" data-tab="preschool"><i class="fas fa-child mr-2"></i>Pre-School</button></li>
+                <li><button class="team-tab px-6 py-2 rounded-full font-semibold transition-all duration-300 bg-gray-100 text-gray-700" data-tab="primary"><i class="fas fa-book-open mr-2"></i>Primary School</button></li>
+                <li><button class="team-tab px-6 py-2 rounded-full font-semibold transition-all duration-300 bg-gray-100 text-gray-700" data-tab="secondary"><i class="fas fa-graduation-cap mr-2"></i>Secondary School</button></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Team Content -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+        <!-- Staff -->
+        <div class="team-content section-reveal" id="staff">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="Image/Teacher Photo/Principal.jpg" alt="Principal" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-red-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-red-700 mb-1">Pushkar Bhattarai</h3>
+                    <p class="text-gray-600">Principal</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Vice Principal" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-red-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-red-700 mb-1">Mrs. Sita Sharma</h3>
+                    <p class="text-gray-600">Vice Principal</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Administrator" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-red-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-red-700 mb-1">Mr. Hari Thapa</h3>
+                    <p class="text-gray-600">Administrator</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Accountant" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-red-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-red-700 mb-1">Mrs. Gita Bista</h3>
+                    <p class="text-gray-600">Accountant</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Exam Coordinator" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-red-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-red-700 mb-1">Mr. Ramesh Chand</h3>
+                    <p class="text-gray-600">Exam Coordinator</p>
+                </div>
+                <div class="hidden md:block"></div>
+            </div>
+        </div>
+
+        <!-- Pre-School -->
+        <div class="team-content section-reveal hidden" id="preschool">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-rose-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-rose-700 mb-1">Mrs. Kabita Joshi</h3>
+                    <p class="text-gray-600">English / Phonics</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/30.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-rose-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-rose-700 mb-1">Mrs. Sunita Deuja</h3>
+                    <p class="text-gray-600">Nepali & Rhymes</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-rose-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-rose-700 mb-1">Mrs. Kamala Bhatta</h3>
+                    <p class="text-gray-600">Mathematics & Sensory</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-rose-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-rose-700 mb-1">Mrs. Nirmala Kunwar</h3>
+                    <p class="text-gray-600">Creative Arts</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary School -->
+        <div class="team-content section-reveal hidden" id="primary">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-amber-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-amber-700 mb-1">Mr. Deepak Saud</h3>
+                    <p class="text-gray-600">English & Social Studies</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/26.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-amber-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-amber-700 mb-1">Mrs. Anju Bhandari</h3>
+                    <p class="text-gray-600">Mathematics & Science</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-amber-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-amber-700 mb-1">Mr. Prakash Rawat</h3>
+                    <p class="text-gray-600">Computer & ICT</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/79.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-amber-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-amber-700 mb-1">Mrs. Sarita Chand</h3>
+                    <p class="text-gray-600">Nepali & Moral Science</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-amber-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-amber-700 mb-1">Mr. Binod Malla</h3>
+                    <p class="text-gray-600">Health & Physical Edu.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secondary School -->
+        <div class="team-content section-reveal hidden" id="secondary">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mr. Keshav Panta</h3>
+                    <p class="text-gray-600">Advanced Mathematics</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/47.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mrs. Radha Oli</h3>
+                    <p class="text-gray-600">Science & Technology</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/36.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mr. Rajendra Awasthi</h3>
+                    <p class="text-gray-600">English Literature</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mr. Mohan Bista</h3>
+                    <p class="text-gray-600">Social Studies & POP</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mrs. Jamuna Bhattarai</h3>
+                    <p class="text-gray-600">Nepali & Optional Nepali</p>
+                </div>
+                <div class="team-card bg-white rounded-2xl shadow-lg p-6 text-center reveal-item">
+                    <img src="https://randomuser.me/api/portraits/men/81.jpg" alt="Teacher" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-purple-100 shadow-md mb-4" loading="lazy">
+                    <h3 class="text-xl font-bold text-purple-700 mb-1">Mr. Suresh Khadka</h3>
+                    <p class="text-gray-600">Computer Science</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="modern-footer pt-16 pb-8 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="Image/School Logo.jpg" alt="logo" class="h-10 w-10 rounded-lg object-cover border border-red-200" loading="lazy">
+                        <span class="text-lg font-extrabold text-gray-800">Birch Hill Academy</span>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed">Nurturing excellence since 2048 B.S. A premier English boarding school in Achham.</p>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-red-200 to-transparent my-4"></div>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="hover:text-red-600 transition"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="hover:text-red-600 transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-gray-600 text-sm">
+                        <li><a href="index.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs text-red-500 mr-2"></i>Home</a></li>
+                        <li><a href="program.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Programs</a></li>
+                        <li><a href="teams.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Our Team</a></li>
+                        <li><a href="gallery.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>Gallery</a></li>
+                        <li><a href="faqs.html" class="hover:text-red-700 transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i>FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Contact</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2"><i class="fas fa-map-marker-alt text-red-600 mt-1"></i><a href="https://maps.app.goo.gl/z4LyDZTRs2JraKCz9" class="hover:text-red-700">Sanfeairportbazzar-04, Achham, Nepal</a></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-phone-alt text-red-600"></i><a href="tel:+9779865820120" class="hover:text-red-700">+977 9865820120 / 9708476726</a></li>
+                        <li class="flex items-center gap-2"><i class="far fa-envelope text-red-600"></i><a href="mailto:info@birchhillacademy.edu.np" class="hover:text-red-700">info@birchhillacademy.edu.np</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4 class="font-bold text-gray-800 mb-4">Newsletter</h4>
+                    <p class="text-gray-500 text-xs mb-4">Get updates on events and admissions.</p>
+                    <input type="email" placeholder="Your email" class="w-full px-4 py-3 rounded-full bg-white border text-sm mb-3 focus:ring-2 focus:ring-red-200 outline-none transition shadow-sm">
+                    <button class="bg-red-600 text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-red-700 w-full shadow-md hover:shadow-lg transition">Subscribe</button>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 my-8"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-2">
+                <p>© 2025 Birch Hill Academy. All rights reserved.</p>
+                <p class="flex items-center gap-1">Crafted with <span class="text-red-500 text-lg">❤️</span> by <span id="supekshaCredit" class="credit-red font-semibold">Supeksha Innovations Nepal</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 bg-gradient-to-r from-red-600 to-rose-600 text-white p-3.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 z-50 border border-white/30" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up text-lg"></i>
+    </button>
+
+    <script>
+        (function() {
+            // Preloader
+            window.addEventListener('load', function() {
+                setTimeout(() => {
+                    const preloader = document.getElementById('preloader');
+                    preloader.style.opacity = '0';
+                    preloader.style.pointerEvents = 'none';
+                    setTimeout(() => preloader.style.display = 'none', 700);
+                }, 600);
+                adjustLayout();
+                initScrollHandler();
+            });
+
+            function adjustLayout() {
+                const topBar = document.getElementById('topContactBar');
+                const nav = document.getElementById('mainNav');
+                if (topBar && nav) {
+                    nav.style.top = topBar.offsetHeight + 'px';
+                }
+            }
+            window.addEventListener('resize', adjustLayout);
+
+            function initScrollHandler() {
+                const nav = document.getElementById('mainNav');
+                const topBar = document.getElementById('topContactBar');
+                const menuBtn = document.getElementById('menuBtn');
+                const scrollTopBtn = document.getElementById('scrollTopBtn');
+                const credit = document.getElementById('supekshaCredit');
+
+                function onScroll() {
+                    const scrollY = window.scrollY;
+                    if (scrollY > 60) {
+                        nav.classList.add('nav-scrolled');
+                        if (menuBtn) menuBtn.classList.add('nav-scrolled-btn');
+                        if (topBar) topBar.classList.add('topbar-scrolled');
+                    } else {
+                        nav.classList.remove('nav-scrolled');
+                        if (menuBtn) menuBtn.classList.remove('nav-scrolled-btn');
+                        if (topBar) topBar.classList.remove('topbar-scrolled');
+                    }
+                    if (scrollY > 400) {
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto');
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                    } else {
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto');
+                    }
+                    if (credit) {
+                        if (scrollY > 200) credit.classList.add('scrolled');
+                        else credit.classList.remove('scrolled');
+                    }
+                }
+                window.addEventListener('scroll', onScroll);
+                onScroll(); // initial state
+            }
+
+            // Mobile menu
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            let menuOpen = false;
+            menuBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                menuOpen = !menuOpen;
+                if (menuOpen) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    mobileMenu.style.animation = 'fadeInUp 0.35s cubic-bezier(0.2, 0.9, 0.3, 1) forwards';
+                    menuBtn.innerHTML = '<i class="fas fa-times"></i>';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            document.addEventListener('click', function(e) {
+                if (menuOpen && !mobileMenu.contains(e.target) && e.target !== menuBtn && !menuBtn.contains(e.target)) {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+            window.addEventListener('scroll', function() {
+                if (menuOpen && window.scrollY > 100) {
+                    menuOpen = false;
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            // Tabs logic
+            const tabs = document.querySelectorAll('.team-tab');
+            const contents = document.querySelectorAll('.team-content');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => {
+                        t.classList.remove('active', 'bg-gradient-to-r', 'text-white');
+                        t.classList.add('bg-gray-100', 'text-gray-700');
+                    });
+                    tab.classList.add('active');
+                    tab.classList.remove('bg-gray-100', 'text-gray-700');
+                    contents.forEach(c => c.classList.add('hidden'));
+                    const target = document.getElementById(tab.dataset.tab);
+                    target.classList.remove('hidden');
+                    // Re-trigger reveal if already revealed
+                    target.classList.remove('revealed');
+                    setTimeout(() => {
+                        target.classList.add('revealed');
+                    }, 20);
+                });
+            });
+
+            // Reveal on scroll
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('revealed');
+                        revealObserver.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+            document.querySelectorAll('.section-reveal').forEach(el => revealObserver.observe(el));
+
+            // Scroll to top
+            document.getElementById('scrollTopBtn').addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Context menu
+            document.addEventListener('contextmenu', e => e.preventDefault());
+        })();
+
+        // Disable common developer-tool shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.keyCode === 123) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 73) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 74) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 67) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.keyCode === 85) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && e.keyCode === 83) {
+                e.preventDefault();
+                return false;
+            }
+        });
+        document.addEventListener('contextmenu', e => e.preventDefault());
+    </script>
+</body>
+</html>
